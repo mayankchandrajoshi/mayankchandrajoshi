@@ -113,18 +113,7 @@ Technologies I work with, grouped by where they fit in the engineering process.
 
 ## `~/activity`
 
-<table>
-  <tr>
-    <td>
-      <img height="165" src="https://github-readme-stats.shion.dev/api?username=mayankchandrajoshi&hide_border=false&count_private=false&bg_color=0d1117&border_color=30363d&title_color=e3b341&icon_color=e3b341&text_color=c9d1d9&text_bold=false" />
-    </td>
-    <td>
-      <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mayankchandrajoshi&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=e3b341&text_color=c9d1d9" />
-    </td>
-  </tr>
-</table>
-
-<img src="https://streak-stats.demolab.com/?user=mayankchandrajoshi&background=0d1117&border=30363d&stroke=30363d&ring=e3b341&fire=e3b341&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=e3b341&sideLabels=8b949e&dates=8b949e" />
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mayankchandrajoshi&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=e3b341&text_color=c9d1d9" />
 
 <br/>
 
