@@ -1,15 +1,27 @@
+
 <h1 align="left">Mayank Chandra Joshi</h1>
 
 <p align="left">
-  <code>software developer</code> · <code>mobile + backend</code> · <code>1.5+ yrs shipping</code>
+  <code>software developer</code> · <code>mobile + backend + AI</code> · <code>1.6+ yrs building software</code>
 </p>
 
 ```ts
 const mayank = {
   role: "Software Developer",
-  builds: ["React Native apps", "NestJS / Node.js backends"],
-  cares: ["practical products", "clean APIs", "system design"],
-  currently: "leveling up problem solving & architecture",
+  builds: [
+    "Cross-platform mobile applications",
+    "Scalable backend systems & APIs",
+    "AI-powered applications and voice bots",
+    "Desktop applications",
+  ],
+  stack: ["React Native", "TypeScript", "Node.js", "NestJS"],
+  interests: [
+    "System design & distributed systems",
+    "Software architecture",
+    "AI engineering",
+    "Problem solving",
+  ],
+  currently: "Building better software, one system at a time.",
   reachMe: "mayankjoshi9871@gmail.com",
 } as const;
 ```
@@ -18,7 +30,7 @@ const mayank = {
 
 ## `~/stack`
 
-I think in layers, so the stack is grouped the same way.
+Technologies I work with, grouped by where they fit in the engineering process.
 
 <table>
   <tr>
@@ -42,24 +54,13 @@ I think in layers, so the stack is grouped the same way.
     </td>
   </tr>
   <tr>
-    <td><b>Data</b></td>
+    <td><b>Data & Messaging</b></td>
     <td>
       <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=47A248" />
       <img src="https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=4479A1" />
       <img src="https://img.shields.io/badge/Redis-0d1117?style=flat-square&logo=redis&logoColor=DC382D" />
       <img src="https://img.shields.io/badge/Neo4j-0d1117?style=flat-square&logo=neo4j&logoColor=008CC1" />
       <img src="https://img.shields.io/badge/Elasticsearch-0d1117?style=flat-square&logo=elasticsearch&logoColor=0377CC" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Infra</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED" />
-      <img src="https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonaws&logoColor=FF9900" />
-      <img src="https://img.shields.io/badge/Google_Cloud-0d1117?style=flat-square&logo=googlecloud&logoColor=4285F4" />
-      <img src="https://img.shields.io/badge/Nginx-0d1117?style=flat-square&logo=nginx&logoColor=009639" />
-      <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white" />
-      <img src="https://img.shields.io/badge/Netlify-0d1117?style=flat-square&logo=netlify&logoColor=00C7B7" />
     </td>
   </tr>
   <tr>
@@ -71,6 +72,24 @@ I think in layers, so the stack is grouped the same way.
       <img src="https://img.shields.io/badge/MUI-0d1117?style=flat-square&logo=mui&logoColor=007FFF" />
       <img src="https://img.shields.io/badge/Sass-0d1117?style=flat-square&logo=sass&logoColor=CC6699" />
       <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infrastructure</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=2496ED" />
+      <img src="https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonaws&logoColor=FF9900" />
+      <img src="https://img.shields.io/badge/Google_Cloud-0d1117?style=flat-square&logo=googlecloud&logoColor=4285F4" />
+      <img src="https://img.shields.io/badge/Nginx-0d1117?style=flat-square&logo=nginx&logoColor=009639" />
+      <img src="https://img.shields.io/badge/Vercel-0d1117?style=flat-square&logo=vercel&logoColor=white" />
+      <img src="https://img.shields.io/badge/Netlify-0d1117?style=flat-square&logo=netlify&logoColor=00C7B7" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Desktop & Systems</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Tauri-0d1117?style=flat-square&logo=tauri&logoColor=FFC131" />
+      <img src="https://img.shields.io/badge/Rust-0d1117?style=flat-square&logo=rust&logoColor=DEA584" />
     </td>
   </tr>
   <tr>
@@ -88,7 +107,7 @@ I think in layers, so the stack is grouped the same way.
   </tr>
 </table>
 
-<sub>Also written: C++, HTML/CSS, EJS, Webpack, Babel, Styled Components.</sub>
+<sub>Also familiar with: C++, HTML/CSS, EJS, Webpack, Babel, Styled Components.</sub>
 
 <br/>
 
@@ -111,4 +130,4 @@ I think in layers, so the stack is grouped the same way.
 
 ## `~/contact`
 
-[LinkedIn](https://linkedin.com/in/mayank-chandra-joshi) &nbsp;/&nbsp; [Medium](https://medium.com/@mayankcjoshi) &nbsp;/&nbsp; [X](https://x.com/mayankjoshi9871) &nbsp;/&nbsp; [Instagram](https://instagram.com/mayankcjoshi) &nbsp;/&nbsp; [Email](mailto:mayankjoshi9871@gmail.com)
+[Portfolio](https://portfolio-mjmj.vercel.app) &nbsp;/&nbsp; [LinkedIn](https://linkedin.com/in/mayank-chandra-joshi) &nbsp;/&nbsp; [GitHub](https://github.com/mayankchandrajoshi) &nbsp;/&nbsp; [Medium](https://medium.com/@mayankcjoshi) &nbsp;/&nbsp; [X](https://x.com/mayankjoshi9871) &nbsp;/&nbsp; [Email](mailto:mayankjoshi9871@gmail.com)
