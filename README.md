@@ -2,7 +2,7 @@
 <h1 align="left">Mayank Chandra Joshi</h1>
 
 <p align="left">
-  <code>software developer</code> · <code>mobile + backend + AI</code> · <code>1.6+ yrs building software</code>
+  <code>software developer</code> · <code>mobile + backend + AI</code> · <code>1 year 10 months+ building software</code>
 </p>
 
 ```ts
