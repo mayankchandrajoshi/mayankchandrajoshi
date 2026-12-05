@@ -111,12 +111,6 @@ Technologies I work with, grouped by where they fit in the engineering process.
 
 <br/>
 
-## `~/activity`
-
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mayankchandrajoshi&layout=compact&hide_border=false&bg_color=0d1117&border_color=30363d&title_color=e3b341&text_color=c9d1d9" />
-
-<br/>
-
 ## `~/contact`
 
 [Portfolio](https://portfolio-mjmj.vercel.app) &nbsp;/&nbsp; [LinkedIn](https://linkedin.com/in/mayank-chandra-joshi) &nbsp;/&nbsp; [GitHub](https://github.com/mayankchandrajoshi) &nbsp;/&nbsp; [Medium](https://medium.com/@mayankcjoshi) &nbsp;/&nbsp; [X](https://x.com/mayankjoshi9871) &nbsp;/&nbsp; [Email](mailto:mayankjoshi9871@gmail.com)
