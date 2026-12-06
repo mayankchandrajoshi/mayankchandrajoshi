@@ -113,4 +113,4 @@ Technologies I work with, grouped by where they fit in the engineering process.
 
 ## `~/contact`
 
-[Portfolio](mayankcjoshi.com) &nbsp;/&nbsp; [LinkedIn](https://linkedin.com/in/mayank-chandra-joshi) &nbsp;/&nbsp; [GitHub](https://github.com/mayankchandrajoshi) &nbsp;/&nbsp; [Medium](https://medium.com/@mayankcjoshi) &nbsp;/&nbsp; [X](https://x.com/mayankjoshi9871) &nbsp;/&nbsp; [Email](mailto:mayankjoshi9871@gmail.com)
+[Portfolio](https://mayankcjoshi.com) &nbsp;/&nbsp; [LinkedIn](https://linkedin.com/in/mayank-chandra-joshi) &nbsp;/&nbsp; [GitHub](https://github.com/mayankchandrajoshi) &nbsp;/&nbsp; [Medium](https://medium.com/@mayankcjoshi) &nbsp;/&nbsp; [X](https://x.com/mayankjoshi9871) &nbsp;/&nbsp; [Email](mailto:mayankjoshi9871@gmail.com)
